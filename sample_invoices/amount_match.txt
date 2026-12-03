@@ -1,0 +1,7 @@
+Invoice Number: INV-OTHER
+Seller GSTIN: 37ABCDE1234F1ZZ
+Buyer GSTIN: 36PQRSX5678K1ZZ
+Invoice Date: 2026-12-01
+Due Date: 2027-03-01
+Item: Industrial supplies | 10 | 40000
+Total INR: 400000

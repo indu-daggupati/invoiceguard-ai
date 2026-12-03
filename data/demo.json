@@ -1,0 +1,40 @@
+{
+  "debtor": "36PQRSX5678K1ZZ",
+  "history": {
+    "total": 20,
+    "late": 2,
+    "defaults": 0
+  },
+  "ledger": [
+    {
+      "month": "2026-06",
+      "inflow": 300000,
+      "outflow": 120000
+    },
+    {
+      "month": "2026-07",
+      "inflow": 300000,
+      "outflow": 120000
+    },
+    {
+      "month": "2026-08",
+      "inflow": 300000,
+      "outflow": 120000
+    },
+    {
+      "month": "2026-09",
+      "inflow": 300000,
+      "outflow": 120000
+    },
+    {
+      "month": "2026-10",
+      "inflow": 300000,
+      "outflow": 120000
+    },
+    {
+      "month": "2026-11",
+      "inflow": 300000,
+      "outflow": 120000
+    }
+  ]
+}
